@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#132c2f" />
+    <meta
+      name="description"
+      content="Rehearse a Fearless series. Find the pick that leaves two roles fighting for one champion, compare other endings and print a plan. Runs locally."
+    />
+    <title>Fifth Seat · Fearless draft rehearsal</title>
+    <link rel="icon" href="mark.svg" />
+    <link
+      rel="preload"
+      href="fonts/barlow-condensed-800.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="fonts/archivo-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="desk.css?v=57bde2c808" />
+    <script defer src="desk.js?v=15f0eeac68"></script>
+    <script defer src="example.js?v=2a6ebfd99e"></script>
+    <script defer src="pins.js?v=d2a6745ad8"></script>
+    <script defer src="app.js?v=aab96501bc"></script>
+  </head>
+  <body>
+    <noscript>Enable JavaScript to rehearse a series in your browser.</noscript>
+    <a class="skip" href="#board">Skip to the draft</a>
+    <div id="shell"></div>
+    <dialog id="card" aria-labelledby="cardTitle"></dialog>
+    <div id="notice" role="status" aria-live="polite"></div>
+  </body>
+</html>

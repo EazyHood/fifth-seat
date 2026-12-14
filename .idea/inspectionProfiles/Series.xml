@@ -1,0 +1,16 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Series"/>
+    <inspection_tool class="PyUnusedLocal" enabled="true" level="WARNING" enabled_by_default="true"/>
+    <inspection_tool class="PyArgumentList" enabled="true" level="WARNING" enabled_by_default="true"/>
+    <inspection_tool class="PyUnreachableCode" enabled="true" level="WARNING" enabled_by_default="true"/>
+    <inspection_tool class="PyRedeclaration" enabled="true" level="WARNING" enabled_by_default="true"/>
+    <inspection_tool class="PyShadowingNames" enabled="true" level="WARNING" enabled_by_default="true"/>
+    <inspection_tool class="PyTypeChecker" enabled="true" level="WARNING" enabled_by_default="true"/>
+    <inspection_tool class="PyPep8" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <option name="ignoredErrors">
+        <list><option value="E501"/></list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

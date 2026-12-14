@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Replay and adversarial cases" type="tests" factoryName="Unittests">
+    <module name="fifth-seat"/>
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/analyst"/>
+    <option name="IS_MODULE_SDK" value="true"/>
+    <option name="_new_target" value="&quot;$PROJECT_DIR$/analyst&quot;"/>
+    <option name="_new_targetType" value="&quot;PATH&quot;"/>
+    <method v="2"/>
+  </configuration>
+</component>

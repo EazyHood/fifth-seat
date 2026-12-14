@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Compare Python with the browser engine" type="PythonConfigurationType" factoryName="Python">
+    <module name="fifth-seat" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/analyst" />
+    <option name="IS_MODULE_SDK" value="true" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/analyst/crosscheck.py" />
+    <option name="PARAMETERS" value="" />
+    <method v="2" />
+  </configuration>
+</component>

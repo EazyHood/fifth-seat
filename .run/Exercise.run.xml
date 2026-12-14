@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Build the practice case" type="PythonConfigurationType" factoryName="Python">
+    <module name="fifth-seat" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/analyst" />
+    <option name="IS_MODULE_SDK" value="true" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/analyst/make_case.py" />
+    <option name="PARAMETERS" value="" />
+    <method v="2" />
+  </configuration>
+</component>
